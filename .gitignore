@@ -1,0 +1,5 @@
+#cpp build files
+build/
+
+#priv stuff
+priv/
