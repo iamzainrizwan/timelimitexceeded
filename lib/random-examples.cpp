@@ -1,8 +1,5 @@
-#include <fstream>
-#include <vector>
-
-using std::ofstream;
-using std::vector;
+#include <bits/stdc++.h>
+using namespace std;
 
 // by the way, this is how you define a 2d vector manually (useful for testing)
 vector<vector<int>> grid{
@@ -15,4 +12,14 @@ vector<vector<int>> grid{
 void writeHello() {
   ofstream writer("filename.txt");
   writer << "Hello disk!\n";
+}
+
+// input a known number n ints from stdin
+void lineInput() {
+  int n;
+  cin >> n;
+  vector<int> nums(n);
+  for (int &x : nums) {
+    cin >> x;
+  }
 }
